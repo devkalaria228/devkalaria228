@@ -1,22 +1,42 @@
-# Dev Kalariya: Data Analyst Projects
+# Hi, I'm Dev Kalariya
 
-Four projects from the resume, each built end to end and run. Every number quoted in the READMEs came from running the code in this folder.
+**Data Analyst** · B.Tech Computer Engineering (3rd year), Marwadi University, Rajkot, India · Open to data analyst internships and entry-level roles
 
-| # | Project | Data | What you get |
-|---|---------|------|--------------|
-| 1 | [Customer Churn Analysis and Prediction](01-customer-churn) | **Real**: IBM Telco churn dataset, 7,043 customers | Cleaning, EDA, logistic regression, 7 SQL queries, charts, HTML dashboard, scored customer file for Power BI |
-| 2 | [Retail Sales and Inventory Performance](02-retail-sales-inventory) | **Synthetic** (seeded generator, deliberately messy) | Data generator, automated cleaning pipeline, MySQL schema, 8 SQL queries, Excel report with charts, HTML dashboard |
-| 3 | [KickCart: E-Commerce Database and Sales Analytics](03-kickcart) | **Synthetic** demo data | MySQL schema (8 tables), seed script, Node.js/Express API, storefront, 8 analytics queries, report |
-| 4 | [HR Employee Attrition Analysis](04-hr-attrition) | **Real**: IBM HR Analytics dataset, 1,470 employees | MySQL schema + view, 10 SQL queries, Excel report with charts and heat-map formatting, HTML dashboard, high-risk segments |
+I turn raw data into clear answers: cleaning it, querying it with SQL, analysing it in Python and Excel, and presenting it in dashboards that non-technical people can act on.
 
-## Be upfront about these when you show them
-- **Projects 2 and 3 run on synthetic data**, because no real retail or shop data was provided. Say so in interviews and in the project READMEs. The code is real; the findings are not business findings.
-- **Power BI files (.pbix) can't be created here.** Every project exports a clean CSV and has a self-contained HTML dashboard instead. [POWERBI_GUIDE.md](POWERBI_GUIDE.md) lists the steps and measures to build the actual Power BI versions, which your resume says you did.
-- The resume line "reducing manual reporting time significantly" (project 2) is not something this code measured. The pipeline runs in about 3 seconds. Only keep that claim if you can back it up.
+<p align="left">
+  <a href="mailto:devkalaria228@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
 
-## Setup
-```bash
-pip install -r requirements.txt
-# MySQL or MariaDB running locally; set MYSQL_USER / MYSQL_PASSWORD if not root with an empty password
-```
-Run each project from its own folder (see its README). Projects 1, 2 and 4 use Python; project 3 uses Node.js 18+.
+### Skills
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
+Also: Tableau (basic), R (basic), Linux, A/B testing basics, KPI reporting.
+
+### Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Customer Churn Analysis](https://github.com/devkalaria228/customer-churn-analysis) | Finds why 7,043 telecom customers leave and predicts who is at risk (80.6% test accuracy, ROC AUC 0.84) | Python, Scikit-learn, SQL |
+| [HR Attrition Analysis](https://github.com/devkalaria228/hr-attrition-analysis) | Finds where employees leave and flags high-risk segments (overtime + low pay: 52.9% attrition in R&D) | SQL, Excel, Python |
+| [Retail Sales & Inventory Analysis](https://github.com/devkalaria228/retail-sales-inventory-analysis) | Automated cleaning, SQL analysis, Excel report and dashboard for sales and stock (synthetic data) | SQL, Python, Excel |
+| [KickCart](https://github.com/devkalaria228/kickcart-ecommerce-analytics) | Shoe-store database, API and storefront, plus funnel and cart-abandonment analytics (synthetic data) | Node.js, MySQL |
+| [Weather Forecast](https://github.com/devkalaria228/weather-forecast) | Weather by city or location with 24-hour forecast and air quality | ASP.NET Core, C# |
+| [Language Translator](https://github.com/devkalaria228/language-translator) | Live translator with auto-detect, swap, copy and text-to-speech | HTML, CSS, JavaScript |
+
+Projects marked *synthetic data* are built on generated data and say so in their READMEs.
+
+### Certifications
+Database and SQL, Python for Data Science, Cyber Security (Infosys) · Introduction to Networks, Linux Essentials, Cloud Computing Essentials, C# (Cisco)
+
+**Currently working toward:** Google Data Analytics Professional Certificate · Microsoft Power BI Data Analyst (PL-300) · Tableau Desktop Specialist
