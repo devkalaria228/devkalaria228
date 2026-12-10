@@ -29,12 +29,14 @@ Also: Tableau (basic), R (basic), Linux, A/B testing basics, KPI reporting.
 |---|---|---|
 | [Customer Churn Analysis](https://github.com/devkalaria228/customer-churn-analysis) | Finds why 7,043 telecom customers leave and predicts who is at risk (80.6% test accuracy, ROC AUC 0.84) | Python, Scikit-learn, SQL |
 | [HR Attrition Analysis](https://github.com/devkalaria228/hr-attrition-analysis) | Finds where employees leave and flags high-risk segments (overtime + low pay: 52.9% attrition in R&D) | SQL, Excel, Python |
+| [Netflix Content Analysis](https://github.com/devkalaria228/netflix-content-analysis) | Analyses 8,807 Netflix titles: movies are 69.6% of the catalog and 67% of TV shows end after one season; includes an interactive dashboard | SQL, Python, Excel, Chart.js |
+| [Hamilton F1 Race Analysis](https://github.com/devkalaria228/hamilton-f1-analysis) | Analyses 403 Lewis Hamilton races and 10,042 laps: pole converts to a win 58.1% of the time vs 15.3% otherwise; includes a tyre, teammate and telemetry dashboard | Python, SQL, Excel, Chart.js |
 | [Retail Sales & Inventory Analysis](https://github.com/devkalaria228/retail-sales-inventory-analysis) | Automated cleaning, SQL analysis, Excel report and dashboard for sales and stock (synthetic data) | SQL, Python, Excel |
 | [KickCart](https://github.com/devkalaria228/kickcart-ecommerce-analytics) | Shoe-store database, API and storefront, plus funnel and cart-abandonment analytics (synthetic data) | Node.js, MySQL |
 | [Weather Forecast](https://github.com/devkalaria228/weather-forecast) | Weather by city or location with 24-hour forecast and air quality | ASP.NET Core, C# |
 | [Language Translator](https://github.com/devkalaria228/language-translator) | Live translator with auto-detect, swap, copy and text-to-speech | HTML, CSS, JavaScript |
 
-Projects marked *synthetic data* are built on generated data and say so in their READMEs.
+Projects marked *synthetic data* are built on generated data and say so in their READMEs. The Netflix and Hamilton F1 projects use real, public datasets.
 
 ### Certifications
 Database and SQL, Python for Data Science, Cyber Security (Infosys) · Introduction to Networks, Linux Essentials, Cloud Computing Essentials, C# (Cisco)
