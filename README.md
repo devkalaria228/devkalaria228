@@ -39,6 +39,4 @@ Also: Tableau (basic), R (basic), Linux, A/B testing basics, KPI reporting.
 Projects marked *synthetic data* are built on generated data and say so in their READMEs. The Netflix and Hamilton F1 projects use real, public datasets.
 
 ### Certifications
-Database and SQL, Python for Data Science, Cyber Security (Infosys) · Introduction to Networks, Linux Essentials, Cloud Computing Essentials, C# (Cisco)
-
-**Currently working toward:** Google Data Analytics Professional Certificate · Microsoft Power BI Data Analyst (PL-300) · Tableau Desktop Specialist
+Deloitte (job simulation), CommonWealth Bank (job simulation), Be10X (AI), Database and SQL, Python for Data Science, Cyber Security (Infosys) · Introduction to Networks, Linux Essentials, Cloud Computing Essentials, C# (Cisco)
